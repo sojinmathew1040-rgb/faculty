@@ -1,0 +1,31 @@
+{
+  "subjectName": "Python Programming",
+  "subjectCode": "DEMO-EST102",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S3",
+  "scheme": "Demonstration curriculum — verify the applicable university scheme before publishing",
+  "description": "A practical introduction to Python programming, including core syntax, control structures, functions, collections, file handling and basic object-oriented programming.",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Introduction to Python and Programming Fundamentals"
+    },
+    {
+      "id": "module-02",
+      "name": "Data Types, Operators and Control Statements"
+    },
+    {
+      "id": "module-03",
+      "name": "Functions, Modules and Packages"
+    },
+    {
+      "id": "module-04",
+      "name": "Lists, Tuples, Dictionaries and Sets"
+    },
+    {
+      "id": "module-05",
+      "name": "File Handling, Exceptions and Object-Oriented Programming"
+    }
+  ]
+}

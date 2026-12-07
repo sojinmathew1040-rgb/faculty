@@ -1,0 +1,26 @@
+{
+  "materials": [
+    {
+      "title": "Module 2 Lecture Notes",
+      "category": "modules",
+      "module": "module-02",
+      "type": "Lecture Notes",
+      "file": "modules/module-02/lecture-notes.md",
+      "description": "Relational model basics."
+    },
+    {
+      "title": "Sample SQL Queries",
+      "category": "sample-programs",
+      "type": "Sample Program",
+      "file": "sample-programs/student-queries.sql",
+      "description": "Demo SQL (previewed only)."
+    },
+    {
+      "title": "Assignment 1",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Practice questions."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "subjectName": "Database Management Systems",
+  "subjectCode": "DEMO-CST305",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S5",
+  "scheme": "Demonstration curriculum — verify the applicable university scheme before publishing",
+  "description": "An overview of database concepts, relational data models, SQL, database design, normalization, transactions and database management practices.",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Introduction to Database Systems and Database Architecture"
+    },
+    {
+      "id": "module-02",
+      "name": "Relational Model and SQL"
+    },
+    {
+      "id": "module-03",
+      "name": "Entity-Relationship Modelling and Database Design"
+    },
+    {
+      "id": "module-04",
+      "name": "Functional Dependencies and Normalization"
+    },
+    {
+      "id": "module-05",
+      "name": "Transactions, Concurrency Control and Recovery"
+    }
+  ]
+}

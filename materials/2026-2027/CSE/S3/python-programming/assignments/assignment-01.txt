@@ -1,0 +1,4 @@
+Assignment 1 (demonstration)
+
+1. Write a program to check whether a number is prime.
+2. Count word frequency in a sentence using a dictionary.

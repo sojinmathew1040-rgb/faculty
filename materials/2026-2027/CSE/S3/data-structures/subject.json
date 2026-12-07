@@ -1,0 +1,31 @@
+{
+  "subjectName": "Data Structures",
+  "subjectCode": "DEMO-CST201",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S3",
+  "scheme": "Demonstration curriculum — verify the applicable university scheme before publishing",
+  "description": "An introductory course covering fundamental data structures, their operations, implementation concepts and applications in problem-solving.",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Introduction to Data Structures"
+    },
+    {
+      "id": "module-02",
+      "name": "Arrays, Linked Lists and Strings"
+    },
+    {
+      "id": "module-03",
+      "name": "Stacks and Queues"
+    },
+    {
+      "id": "module-04",
+      "name": "Trees and Binary Search Trees"
+    },
+    {
+      "id": "module-05",
+      "name": "Graphs, Searching and Sorting"
+    }
+  ]
+}

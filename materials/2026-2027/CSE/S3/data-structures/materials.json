@@ -1,0 +1,27 @@
+{
+  "materials": [
+    {
+      "title": "Module 1 Lecture Notes",
+      "category": "modules",
+      "module": "module-01",
+      "type": "Lecture Notes",
+      "file": "modules/module-01/lecture-notes.md",
+      "description": "Introductory overview."
+    },
+    {
+      "title": "Stack Implementation",
+      "category": "modules",
+      "module": "module-03",
+      "type": "Sample Program",
+      "file": "modules/module-03/stack.py",
+      "description": "Demo program (previewed only, never executed)."
+    },
+    {
+      "title": "Assignment 1",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Practice questions."
+    }
+  ]
+}

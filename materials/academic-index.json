@@ -1,0 +1,31 @@
+{
+  "subjects": [
+    {
+      "id": "2026-2027-cse-s3-data-structures",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S3",
+      "subjectName": "Data Structures",
+      "subjectCode": "DEMO-CST201",
+      "path": "materials/2026-2027/CSE/S3/data-structures/"
+    },
+    {
+      "id": "2026-2027-cse-s3-python-programming",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S3",
+      "subjectName": "Python Programming",
+      "subjectCode": "DEMO-EST102",
+      "path": "materials/2026-2027/CSE/S3/python-programming/"
+    },
+    {
+      "id": "2026-2027-cse-s5-database-management-systems",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S5",
+      "subjectName": "Database Management Systems",
+      "subjectCode": "DEMO-CST305",
+      "path": "materials/2026-2027/CSE/S5/database-management-systems/"
+    }
+  ]
+}
